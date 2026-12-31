@@ -58,10 +58,9 @@ h1{font-family:'Great Vibes',cursive;font-size:clamp(40px,9vw,66px);line-height:
 <div id="veil" hidden>
 <button id="env" aria-label="A letter for you. Tap to open."><span>27</span></button>
 <div id="letter" hidden>
-<p id="dear">For My Dearest Brian,</p>
-<p>Selamat yaa karena sudah berhasil survive selama setahun ini, ade bangga sekali sama mas! Thank you for staying by my side. You make my bad days feel so much lighter.</p>
-<p>I really appreciate all the little things you do. Let us leave all the heavy moments behind. I am excited to start a new year with you.</p>
-<p>Thank you for always listening to my random stories. You mean more to me than words can say. Happy New Year to my favorite person.</p>
+<p>You made it to the end of 2026, and I hope you give yourself credit for everything it took to get here. Mas, I wish you nothing less than a life filled with meaningful achievements, genuine happiness, good health, and the kind of peace that stays even when things get difficult. Di tahun 2027 ini, aku beneran mendoakan kesehatanmu banget. Tolong dijaga ya pola hidupnya, mulai dari makan, minum, beraktivitas, sampai tidur lagi.</p>
+<p>Aku mau kita bareng-bareng terus. I look forward to another year of loving, learning, laughing, and growing alongside you. Whatever comes our way, I hope we always find our way back to understanding each other.</p>
+<p>Happy New Year, My Dearest Man.</p>
 <p><i id="mine"></i></p>
 <p><button id="again">Watch it again</button></p>
 </div>
@@ -69,7 +68,7 @@ h1{font-family:'Great Vibes',cursive;font-size:clamp(40px,9vw,66px);line-height:
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 // change the names here
-const FROM="Timothy",TO="Ajendra";
+const FROM="Morgana",TO="Arveno Garshaka";
 const $=id=>document.getElementById(id),R=Math.random,calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const renderer=new THREE.WebGLRenderer({alpha:true,antialias:true});
 renderer.setPixelRatio(Math.min(devicePixelRatio,2));
@@ -117,7 +116,7 @@ function write(){
   g.fillStyle="#4a1d0e";g.textAlign="center";
   g.font="italic 500 26px 'EB Garamond',Georgia,serif";g.fillText("To "+TO,256,171,240);
   g.font="44px 'Great Vibes',cursive";
-  ["May 2027","be gentle","with you"].forEach((t,i)=>g.fillText(t,256,226+i*48,240));
+  ["May every effort in 2027 you make bring you closer to the life you've always wanted."].forEach((t,i)=>g.fillText(t,256,226+i*48,240));
   g.font="italic 500 24px 'EB Garamond',Georgia,serif";g.fillText("From "+FROM,256,378,240);
   faceTex.anisotropy=8;faceTex.needsUpdate=true;
 }
@@ -138,7 +137,7 @@ for(let i=0;i<380;i++){
 }
 
 // seven wishes, one inside each bright lantern
-const WISHES=["I hope next year brings you endless peace and happiness.","May all your hard work finally pay off this year.","I wish for you to always stay healthy and safe.","May you achieve every single dream you have been chasing.","I hope your days are filled with more laughter than stress.","May we keep growing stronger and happier together next year.","I wish you courage to try new things without fear.","May you always remember how deeply loved and appreciated you are.","I hope this new year treats you gently and kindly."];
+const WISHES=["May success, abundance, and happiness always find you.","May you never have to sacrifice your happiness just to achieve your ambitions.","May life be kinder to you, and may your dreams find their way home.","May you always be healthy, protected, and surrounded by genuine love.","May we continue choosing each other, through every season of life.","May this year bring us more love, patience, laughter, and beautiful memories.","May everything good you've given to this world find its way back to you."];
 const SLOTS=[[-.62,.45],[.58,.52],[-.05,.26],[.66,.06],[-.66,-.02],[.3,-.24],[-.34,-.34]];
 // 3D wish lanterns
 function wishFace(text){
